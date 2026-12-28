@@ -79,7 +79,7 @@
 		"@release-it/conventional-changelog": "^12.0.0",
 		"@types/node": "26.6.12",
 		"@vitest/coverage-v8": "5.1.2",
-		"discord.js": "14.28.1",
+		"discord.js": "14.29.0",
 		"eslint": "^10.0.0",
 		"eslint-plugin-perfectionist": "5.14.0",
 		"eslint-plugin-prettier": "5.5.7",
